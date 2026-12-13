@@ -14,7 +14,7 @@ export default function About() {
   const stats = [
     { value: "42",   label: t("about.stats.school") },
     { value: "Junior",   label: t("about.stats.years") },
-    { value: "3",   label: t("about.stats.projects") },
+    { value: "5",   label: t("about.stats.projects") },
     { value: "FR/EN",label: t("about.stats.languages") },
   ];
 

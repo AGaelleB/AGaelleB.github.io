@@ -117,13 +117,41 @@
       },
       "biscotte": {
         "title": "Biscotte",
-        "tagline": "Application mobile de gestion de recettes personnelles",
-        "description": "Application mobile pour créer, organiser et retrouver ses recettes de cuisine. Stockage local SQLite, interface soignée, gestion des ingrédients, étapes de préparation et photos. Projet personnel en cours.",
+        "tagline": "Application mobile de recettes à partager avec ses proches",
+        "description": "Carnet de recettes mobile pensé local d'abord (SQLite) et synchronisé dans le cloud avec Supabase. On y crée, importe et cuisine ses recettes, on gère son placard et sa liste de courses, on planifie sa semaine et on partage ce qu'on a cuisiné avec ses proches. Interface traduite en 4 langues.",
         "highlights": [
-          "CRUD complet des recettes",
-          "Stockage offline avec SQLite",
-          "Gestion des photos de recettes",
-          "Interface mobile-first soignée"
+          "Import de recettes depuis un lien (schema.org) ou un texte collé",
+          "Mode cuisine avec minuteurs et notifications",
+          "Placard, liste de courses par rayon et menu de la semaine",
+          "Synchronisation cloud (Supabase) et photos partagées",
+          "Proches, fil d'activité, likes, commentaires et notifications push",
+          "Interface en français, anglais, espagnol et portugais"
+        ]
+      },
+      "gagagratte": {
+        "title": "Gagagratte",
+        "tagline": "Application Android pour ranger, jouer et travailler ses tablatures de guitare",
+        "description": "Application mobile personnelle pour stocker, classer et jouer ses tablatures de guitare. Les tabs collées en texte sont converties au format ChordPro, rangées dans des « bacs de vinyles » par langue et par style, puis jouées avec défilement automatique. L'appli aide aussi à progresser : diagrammes d'accords, transposition, éditeur de rythmique avec métronome, exercices de picking et accordeur au micro.",
+        "highlights": [
+          "Parser texte → ChordPro testé (accords, sections, titre et artiste)",
+          "Import par le menu « Partager » d'Android (module natif maison)",
+          "Score de difficulté automatique, transposition, capo et simplification d'accords",
+          "Diagrammes d'accords en SVG et défilement calé sur la durée du morceau",
+          "Accordeur au micro (détection de hauteur McLeod)",
+          "Éditeur de rythmique, métronome et exercices de picking"
+        ]
+      },
+      "foodwatch": {
+        "title": "FoodWatch",
+        "tagline": "Suivi calorique et de composition corporelle, avec saisie des repas par IA",
+        "description": "Application mobile de suivi nutritionnel pensée hors ligne d'abord : journal des repas, base Ciqual embarquée, pesées et composition corporelle. Les repas se saisissent par photo ou texte (analyse par Gemini via une Edge Function Supabase), par code-barres (Open Food Facts) ou à la main. Les besoins sont calculés sur le profil puis recalés sur la vraie courbe de poids.",
+        "highlights": [
+          "Saisie des repas par photo, texte, dictée vocale ou code-barres",
+          "IA côté serveur (Gemini via Supabase), clé jamais exposée dans l'appli",
+          "Base Ciqual 2025 embarquée et recherche tolérante aux fautes",
+          "Calculs nutritionnels purs et couverts par des tests unitaires",
+          "Poids, composition corporelle et recalage hebdomadaire des objectifs",
+          "Widget Android, Health Connect et mises à jour à distance (EAS Update)"
         ]
       },
       "portfolio": {

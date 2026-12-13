@@ -7,8 +7,6 @@
     "contact": "Contact",
     "cv": "CV"
   },
-
-
   "hero": {
     "label": "Full-Stack Web Developer",
     "name_line1": "Anne-Gaëlle",
@@ -18,8 +16,6 @@
     "cta_contact": "Get in touch",
     "social_label": "Follow me"
   },
-
-
   "about": {
     "section_label": "01 — About",
     "title": "Designing purposeful digital solutions for high-impact projects",
@@ -36,8 +32,6 @@
       "languages": "French / English"
     }
   },
-
-
   "skills": {
     "section_label": "02 — Skills",
     "title": "My Stack",
@@ -64,8 +58,6 @@
       "adaptability": "Adaptability"
     }
   },
-
-
   "projects": {
     "section_label": "03 — Projects",
     "title": "Projects I've worked on:",
@@ -90,15 +82,15 @@
       },
       "transcendence": {
         "title": "ft_transcendence",
-          "tagline": "École 42 final project — Full-featured multiplayer gaming platform",
-          "description": "A complex SPA web application featuring real-time Pong, secure user management, and advanced graphical techniques.",
-          "highlights": [
-            "Secure Auth (JWT, 2FA, OAuth 42)",
-            "AI Opponent and real-time game engine (WebSockets)",
-            "Advanced 3D techniques and game customization",
-            "User stats and game history dashboards",
-            "Multi-language support and browser compatibility"
-          ]
+        "tagline": "École 42 final project — Full-featured multiplayer gaming platform",
+        "description": "A complex SPA web application featuring real-time Pong, secure user management, and advanced graphical techniques.",
+        "highlights": [
+          "Secure Auth (JWT, 2FA, OAuth 42)",
+          "AI Opponent and real-time game engine (WebSockets)",
+          "Advanced 3D techniques and game customization",
+          "User stats and game history dashboards",
+          "Multi-language support and browser compatibility"
+        ]
       },
       "cub3d": {
         "title": "Cub3D",
@@ -125,13 +117,41 @@
       },
       "biscotte": {
         "title": "Biscotte",
-        "tagline": "Personal recipe management mobile app",
-        "description": "Mobile app to create, organize, and find personal cooking recipes. Features SQLite local storage, polished UI, ingredient management, preparation steps, and photos. Personal project in progress.",
+        "tagline": "Mobile recipe app to share with friends and family",
+        "description": "Local-first mobile recipe book (SQLite) with cloud sync through Supabase. Create, import and cook your recipes, manage your pantry and shopping list, plan your week and share what you cooked with friends and family. The interface is translated into 4 languages.",
         "highlights": [
-          "Full recipe CRUD",
-          "Offline storage with SQLite",
-          "Recipe photo management",
-          "Polished mobile-first UI"
+          "Recipe import from a link (schema.org) or pasted text",
+          "Cooking mode with timers and notifications",
+          "Pantry, aisle-sorted shopping list and weekly meal plan",
+          "Cloud sync (Supabase) and shared photos",
+          "Friends, activity feed, likes, comments and push notifications",
+          "Interface in French, English, Spanish and Portuguese"
+        ]
+      },
+      "gagagratte": {
+        "title": "Gagagratte",
+        "tagline": "Android app to store, play and practise guitar tabs",
+        "description": "Personal mobile app to store, sort and play guitar tabs. Tabs pasted as text are converted to ChordPro, filed into \"vinyl crates\" by language and style, then played with auto-scroll. It also helps you improve: chord diagrams, transposition, a strumming editor with metronome, picking exercises and a microphone tuner.",
+        "highlights": [
+          "Tested text → ChordPro parser (chords, sections, title and artist)",
+          "Import from Android's Share menu (custom native module)",
+          "Automatic difficulty score, transposition, capo and chord simplification",
+          "SVG chord diagrams and scrolling matched to the song's length",
+          "Microphone tuner (McLeod pitch detection)",
+          "Strumming editor, metronome and picking exercises"
+        ]
+      },
+      "foodwatch": {
+        "title": "FoodWatch",
+        "tagline": "Calorie and body-composition tracker with AI meal logging",
+        "description": "Offline-first nutrition tracking app: meal log, embedded Ciqual food database, weigh-ins and body composition. Meals can be logged by photo or text (analysed by Gemini through a Supabase Edge Function), by barcode (Open Food Facts) or by hand. Energy needs are computed from the profile, then adjusted to the actual weight trend.",
+        "highlights": [
+          "Meal logging by photo, text, voice or barcode",
+          "Server-side AI (Gemini via Supabase), API key never shipped in the app",
+          "Embedded Ciqual 2025 database and typo-tolerant search",
+          "Pure nutrition maths covered by unit tests",
+          "Weight, body composition and weekly target adjustment",
+          "Android widget, Health Connect and over-the-air updates (EAS Update)"
         ]
       },
       "portfolio": {
@@ -147,8 +167,6 @@
       }
     }
   },
-
-
   "timeline": {
     "section_label": "04 — Timeline",
     "title": "My Journey",
@@ -176,8 +194,6 @@
       }
     }
   },
-
-
   "contact": {
     "section_label": "05 — Contact",
     "title_line1": "Let's work",
